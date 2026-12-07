@@ -18,8 +18,7 @@
 | 2023 – 2024 | **SEAT CODE** | **Team Lead**<br>Managed 5 people and 3 external contributors: OKRs, biweekly 1:1s, performance and salary reviews. |
 | 2021 – 2023 | **SEAT CODE** | **Data Engineer**<br>Backend, data ingestion and AWS infrastructure for pricing optimization and connected-car data. |
 | 2020 – 2021 | **Inner Enterprises** | **CTO (hands-on)**<br>Owned all tech at a genetic-testing company: algorithms, pipelines, web apps, infrastructure. |
-| 2015 – 2020 | **Ascidea** | **Bioinformatics Tech Lead**<br>Principal NGS data analyst. Built analysis pipelines and new genetic test products on AWS. |
-| 2012 – 2015 | **Centre for Genomic Regulation** | **Bioinformatics Data Analyst**<br>Standardized NGS pipelines for breast cancer research. |
+| 2012 – 2020 | **Ascidea, Centre for Genomic Regulation** | **Bioinformatics: Data Analyst → Tech Lead**<br>Built NGS analysis pipelines for cancer research and genetic test products. |
 
 ## 🛠️ Stack
 
